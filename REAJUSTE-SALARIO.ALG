@@ -1,7 +1,8 @@
 Algoritmo "reajuste-salario"
-// Professor   : Jailson Costa
+// Professor   : Jailson Costa dos Santos
 // Descrição   : Programa que ajusta o sálario com base no valor atual
-// Autor(a)    : Gabriel Henrique
+// somando à porcentagem solicitada
+// Autor(a)    : Gabriel Henrique Ruas Batistela
 // Data atual  : 29/08/2025
 Var
 // Seção de Declarações das variáveis 

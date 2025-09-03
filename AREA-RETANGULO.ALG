@@ -1,7 +1,8 @@
 Algoritmo "area-quadrado"
 // Professor   : Jailson Costa dos Santos
-// Descrição   : Este programa define a área do retângulo
-// Autor(a)    : Nome do(a) aluno(a)
+// Descrição   : Este programa define a área do retângulo fazendo o cálculo
+// de sua altura vezes a sua base
+// Autor(a)    : Gabriel Henrique Ruas Batistela
 // Data atual  : 29/08/2025
 Var
 // Seção de Declarações das variáveis

@@ -1,7 +1,8 @@
 Algoritmo "eleitores-validos"
-// Professor   : Jailson Costa
-// Descrição   : Solicita a quantidade de eleitores, brancos, nulos
-// Autor(a)    : Gabriel Henrique
+// Professor   : Jailson Costa dos Santos
+// Descrição   : Solicita a quantidade de eleitores, brancos, nulos e válidos
+// para desobrir a porcentagem de eleitores válidos
+// Autor(a)    : Gabriel HenriqueRuas Batistela
 // Data atual  : 29/08/2025
 Var
 // Seção de Declarações das variáveis 

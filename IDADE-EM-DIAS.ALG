@@ -1,7 +1,7 @@
 Algoritmo "idade-em-dias"
-// Professor   : Jailson Costa
-// Descrição   : Solicita Aanos, meses e dias para exibir a sua idade em dias
-// Autor(a)    : Gabriel Henrique
+// Professor   : Jailson Costa dos Santos
+// Descrição   : Solicita anos, meses e dias para exibir a sua idade em dias
+// Autor(a)    : Gabriel Henrique Ruas Batistela
 // Data atual  : 29/08/2025
 Var
 // Seção de Declarações das variáveis 

@@ -1,7 +1,7 @@
 Algoritmo "numero-antecessor"
-// Professor   : Jailson Costa
+// Professor   : Jailson Costa dos Santos
 // Descrição   : Solicita um número e te retorna o seu antecessor
-// Autor(a)    : Gabriel Henrique
+// Autor(a)    : Gabriel Henrique Ruas Batistela
 // Data atual  : 29/08/2025
 
 Var

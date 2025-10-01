@@ -1,24 +1,19 @@
-Algoritmo "area-quadrado"
+Algoritmo "exercicioFaccat5-pag4"
+// Lógica de Programação
+// Professor   :   Jailson Costa dos Santos
 // Professor   : Jailson Costa dos Santos
-// Descrição   : Este programa define a área do retângulo fazendo o cálculo
-// de sua altura vezes a sua base
+// Descrição   : Solicita um número e te retorna o seu antecessor
 // Autor(a)    : Gabriel Henrique Ruas Batistela
 // Data atual  : 29/08/2025
-Var
-// Seção de Declarações das variáveis
-altura, base, area: real
 
+Var
+   // Seção de Declarações das variáveis
+   numero: inteiro
 
 Inicio
-// Seção de Comandos, procedimento, funções, operadores, etc...
-escreva("Digite a altura do : ")
-leia(altura)
-escreva("Digite o valo da base é: ")
-leia(base)
-
-area <- base * altura
-
-escreva("A Àrea do retângulo é: ", area, "cm²")
-
+   // Seção de Comandos, procedimento, funções, operadores, etc...
+   escreva("Digite um número para descobrir seu antecessor: ")
+   leia(numero)
+   escreva("O número antecessor é: ", numero - 1)
 
 Fimalgoritmo
